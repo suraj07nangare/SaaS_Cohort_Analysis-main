@@ -1,4 +1,4 @@
-# SaaS Cohort & Customer Lifetime Analysis — Updated Dataset
+## SaaS Cohort & Customer Lifetime Analysis — Updated Dataset
 
 ## Executive Summary
 This project analyzes over 5,000 SaaS sales transactions (updated 2024 dataset) to perform a comprehensive cohort analysis, offering valuable insights into customer segmentation, retention, and revenue growth. By identifying key trends and strategic opportunities through the examination of first purchase dates and usage patterns, this analysis outlines a clear roadmap for improving customer retention and maximizing lifetime value, with projected increases of 10% in Gross Dollar Retention, 20% in CLV Growth, and 15% in Expansion MRR.
@@ -205,5 +205,6 @@ This project exemplifies my commitment to driving business value through data an
 
 
 
-#   S a a S _ C o h o r t _ A n a l y s i s - m a i n  
+#   S a a S _ C o h o r t _ A n a l y s i s - m a i n 
+ 
  
